@@ -6,13 +6,12 @@ summary: "A couple of thoughts on when to pair"
 category: peopleware
 tags: [practices, patterns]
 ---
-{% include JB/setup %}
 
 <div style="width: 100%; text-align: center; margin: 1em 0">
     <img style="width: 90%" src="/assets/pair_programming/ikea.jpg" alt="Even Ikea knows pair programming works" />
 	<p style="text-align: center">
 		 by
-		 <a href="http://pairprogramminglife.tumblr.com/post/97514880523/even-ikea-knows-pair-programming-works">pair programming life</a>
+		 <a href="https://pairprogramminglife.tumblr.com/post/97514880523/even-ikea-knows-pair-programming-works">pair programming life</a>
     </p>
 </div>
 

@@ -6,7 +6,6 @@ case"
 category: development
 tags: [java, junit, OO]
 ---
-{% include JB/setup %}
 
 Nowadays we are pretty used to instruct our powerful IDE to generate lots and
 lots of boilerplate with just a couple keystrokes.  This is specially the case
@@ -100,4 +99,4 @@ exceptions are not worthy for the general case because they violate the
 
 [mfeathers]: https://twitter.com/mfeathers
 [^1]: [Clean Code, A handbook of agile software craftsmanship][cc], Chapter 7
-[cc]: http://www.amazon.com/Clean-Code-Handbook-Software-Craftsmanship/dp/0132350882
+[cc]: https://www.amazon.com/Clean-Code-Handbook-Software-Craftsmanship/dp/0132350882

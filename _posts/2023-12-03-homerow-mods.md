@@ -6,7 +6,6 @@ date: 2023-12-03 12:00
 category: tools
 tags: [osx, kmonad, keyboard]
 ---
-{% include JB/setup %}
 
 Since I got the Advantage 360 keyboard I've been experimenting with keyboard
 customizations, and I've found homerow mods to be a very comfortable way to
@@ -120,7 +119,7 @@ them according to a configuration file written in pseudo-lisp.
    you installed kmonad elsewhere):
    ```xml
    <?xml version="1.0" encoding="utf-8"?>
-   <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+   <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "https://www.apple.com/DTDs/PropertyList-1.0.dtd">
    <plist version="1.0">
      <dict>
        <key>Label</key>

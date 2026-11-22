@@ -6,7 +6,6 @@ summary: "Relating my experience pairing to solve the gilded rose kata"
 category: development
 tags: [deliberate-practice, kata]
 ---
-{% include JB/setup %}
 
 You can [deliberately practice][dp] any aspect of the software development
 process, even activities with low or no coding load.  In fact,
@@ -29,12 +28,12 @@ not fully understand the complicated code and any regression could silently
 hide in your changes.
 
 <div style="width: 100%; margin: 1em 0; text-align: center">
-    <img src="/assets/golden_master/handson_approach.gif"
+    <img src="/assets/golden_master/handson_approach.webp"
          alt="A hands on approach"/>
     <p style="text-align: center">
       Hands on approach: don't let lack of tests delay you.<br/>
       Lessons from
-      <a href="http://www.imdb.com/title/tt0375466/?ref_=fn_al_tt_2">Takeshi's Clastle</a>
+      <a href="https://www.imdb.com/title/tt0375466/?ref_=fn_al_tt_2">Takeshi's Clastle</a>
     </p>
 </div>
 
@@ -52,7 +51,7 @@ refactoring is known as the golden master[^3].
          alt="The golden master" style="width: 200px"/>
     <p style="text-align: center">
       All praise to the might golden master.<br/>
-      (Actually a <a href="http://legoindianajones.wikia.com/wiki/Golden_Idol">lego idol</a>)
+      (Actually a <a href="https://legoindianajones.wikia.com/wiki/Golden_Idol">lego idol</a>)
     </p>
 </div>
 
@@ -150,5 +149,5 @@ confidence.
 [katas]: http://codekata.com/
 [gildedrose]: https://github.com/emilybache/GildedRose-Refactoring-Kata
 [olittle]: https://en.wikipedia.org/wiki/Omar_Little
-[legacycode]: http://www.amazon.com/Working-Effectively-Legacy-Michael-Feathers/dp/0131177052
+[legacycode]: https://www.amazon.com/Working-Effectively-Legacy-Michael-Feathers/dp/0131177052
 [scalacheck]: http://www.scalacheck.org/

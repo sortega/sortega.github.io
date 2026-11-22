@@ -5,7 +5,6 @@ summary: "Ruminations after being at a JT tech talk"
 category: development
 tags: [practices, tools, swift]
 ---
-{% include JB/setup %}
 
 At today's internal [JT tech talk][jt] we had some tangential remarks
 on syntax highlighting in Github diffs. It was a snazzy presentation
@@ -18,7 +17,6 @@ base classes from traits just looking at the code.
 [luis]: https://twitter.com/luisrecuenco
 
 <blockquote class="twitter-tweet tw-align-center" lang="en"><p lang="en" dir="ltr">Today as part of our <a href="https://twitter.com/hashtag/jttechtalks?src=hash">#jttechtalks</a>, <a href="https://twitter.com/fillito">@fillito</a> and <a href="https://twitter.com/luisrecuenco">@luisrecuenco</a> introducing <a href="https://twitter.com/SwiftLang">@SwiftLang</a> ! <a href="https://t.co/12dRZM4R0u">pic.twitter.com/12dRZM4R0u</a></p>&mdash; JT Engineering (@jobandtalentEng) <a href="https://twitter.com/jobandtalentEng/status/689470237960486913">January 19, 2016</a></blockquote>
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 Immediately, the slick audience asked whether the community had
 settled with some naming convention to sort this issue out.  Almost as
@@ -44,7 +42,7 @@ For small or simple changes the diff should be enough, even more after
 Github implemented diff context expansion.
 
 <div style="margin: 1em 0; text-align: center">
-    <img src="/assets/diffs/expand.gif" alt="Expanding diff context"
+    <img src="/assets/diffs/expand.webp" alt="Expanding diff context"
          style="width: 85%"/>
     <p style="text-align: center">
       Image from <a href="https://github.com/blog/1705-expanding-context-in-diffs">Github's blog</a>

@@ -6,7 +6,6 @@ summary: Digession on why is so difficult to keep practicing on your free time.
 category: peopleware
 tags: [motivation, kata]
 ---
-{% include JB/setup %}
 
 We, software developers, are a bit like sharks.  Not in the sense of
 blood-seeking Wall Street brokers but in the sense of having a need
@@ -48,7 +47,7 @@ means that we are having a difficult time without deliberate practice
 unless we manage our tendency to procrastinate.
 
 What can we do about it?  As
-[Scott Young proposes](http://www.scotthyoung.com/blog/2015/01/29/projects-or-habits/),
+[Scott Young proposes](https://www.scotthyoung.com/blog/2015/01/29/projects-or-habits/),
 it makes sense to convert our side projects into habits and reap the benefits
 of process orientation.  All sorts of tricks can help, like self-imposing peer
 pressure by working in groups or gamifying techniques like 

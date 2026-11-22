@@ -5,7 +5,6 @@ summary: "It violates your intuitive understanding"
 category: development
 tags: [scala]
 ---
-{% include JB/setup %}
 
 Following the tradition started by [Dijkstra in the sixties][harmful], I want
 to warn you all: Java's `String.split` should be considered harmful. But first,
@@ -51,7 +50,6 @@ However, this implementation is wrong because `String.split` does not behave
 like we expect.
 
 <blockquote class="twitter-tweet tw-align-center" data-lang="en"><p lang="en" dir="ltr">Number one mistake in TDD: Underestimating how effective trivial tests can be in catching bugs.</p>&mdash; Computer Science (@CompSciFact) <a href="https://twitter.com/CompSciFact/status/730755611290415105">May 12, 2016</a></blockquote>
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 A classical move when doing TDD is starting with the degenerate case and then
 more complicated ones.
@@ -175,4 +173,3 @@ is nice for properties that escape static analysis but we are better off when we
 can rely on the compiler or linter.
 
 <blockquote class="twitter-tweet tw-align-center" data-lang="en"><p lang="en" dir="ltr">If only there were a way for a computer to check that objects have the expected type ... <a href="https://t.co/aCYz9Z3M0Q">https://t.co/aCYz9Z3M0Q</a></p>&mdash; Computer Science (@CompSciFact) <a href="https://twitter.com/CompSciFact/status/730769733092544512">May 12, 2016</a></blockquote>
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>

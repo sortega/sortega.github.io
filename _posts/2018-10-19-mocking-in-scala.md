@@ -6,7 +6,6 @@ this post I share what you need to understand how and when."
 category: development
 tags: [scala, java, testing]
 ---
-{% include JB/setup %}
 
 One of the main strengths of Scala is that you can parasite the ecosystem of
 libraries of Java and infrastructure and tooling of the JVM[^1].  Of course,
@@ -224,6 +223,6 @@ under the hood can save you hours of frustration.
 [^4]: Almost all abstractions are leaky. Almost.
 [mockito]: https://site.mockito.org/
 [^5]: Apart from not using mocks...
-[scalamock]: http://scalamock.org/
+[scalamock]: https://scalamock.org/
 [repo]: https://github.com/sortega/mockpost
 [^6]: These names can grow so large when you have lambdas within lambdas that you might [hit the path length limit of Linux][mangling-bug]

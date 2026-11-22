@@ -7,7 +7,6 @@ terser than Java..."
 category: development
 tags: [java, scala, fp]
 ---
-{% include JB/setup %}
 
 Martin Odersky claims in his book *Programming in Scala*[^scala] that Scala is
 terser than Java. Practice confirms this claim as comparable listings tend to
@@ -21,12 +20,200 @@ example, we should get `Odersky, Martin` from `Martin Odersky`.
 
 This is the production code followed by the list of test cases:
 
-<script src="https://gist.github.com/sortega/5841498.js"> </script>
+*[NameInverter.java](https://gist.github.com/sortega/5841498)*
+
+```java
+package nameInverter;
+
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.List;
+
+public class NameInverter {
+  String invertName(String name) {
+    if (name == null || name.length() <= 0)
+      return "";
+    else
+      return formatName(removeHonorifics(splitNames(name)));
+  }
+
+  String formatName(List<String> names) {
+    if (names.size() == 1) {
+      return names.get(0);
+    } else {
+      return formatMultiElementName(names);
+    }
+  }
+
+  String formatMultiElementName(List<String> names) {
+    String postNominal = getPostNominals(names);
+    String firstName = names.get(0);
+    String lastName = names.get(1);
+    return String.format("%s, %s %s", lastName, firstName, postNominal).trim();
+  }
+
+  String getPostNominals(List<String> names) {
+    String postNominalString = "";
+    if (names.size() > 2) {
+      List<String> postNominals = names.subList(2, names.size());
+      for (String pn : postNominals)
+        postNominalString += pn + " ";
+    }
+    return postNominalString;
+  }
+
+  List<String> removeHonorifics(List<String> names) {
+    if (names.size() > 1 && isHonorific(names.get(0)))
+      names.remove(0);
+    return names;
+  }
+
+  boolean isHonorific(String word) {
+    return word.matches("Mr\\.|Mrs\\.");
+  }
+
+  ArrayList<String> splitNames(String name) {
+    return new ArrayList<String>(Arrays.asList(name.trim().split("\\s+")));
+  }
+}
+```
+
+*[NameInverterTest.java](https://gist.github.com/sortega/5841498)*
+
+```java
+package nameInverter;
+
+import org.junit.Before;
+import org.junit.Test;
+
+import static junit.framework.Assert.assertEquals;
+
+public class NameInverterTest {
+  private NameInverter nameInverter;
+
+  @Before
+  public void setup() {
+    nameInverter = new NameInverter();
+  }
+
+  private void assertInverted(String originalName, String invertedName) {
+    assertEquals(invertedName, nameInverter.invertName(originalName));
+  }
+
+  @Test
+  public void givenNull_returnsEmptyString() throws Exception {
+    assertInverted(null, "");
+  }
+
+  @Test
+  public void givenEmptyString_returnEmptyString() throws Exception {
+    assertInverted("", "");
+  }
+
+  @Test
+  public void givenSimpleName_returnSimpleName() throws Exception {
+    assertInverted("Name", "Name");
+  }
+
+  @Test
+  public void givenASimpleNameWithSpaces_returnSimpleNameWithoutSpaces() throws Exception {
+    assertInverted(" Name ", "Name");
+  }
+
+  @Test
+  public void givenFirstLast_returnLastFirst() throws Exception {
+    assertInverted("First Last", "Last, First");
+  }
+
+  @Test
+  public void givenFirstLastWithExtraSpaces_returnLastFirst() throws Exception {
+    assertInverted("  First  Last  ", "Last, First");
+  }
+
+  @Test
+  public void ignoreHonorifics() throws Exception {
+    assertInverted("Mr. First Last", "Last, First");
+    assertInverted("Mrs. First Last", "Last, First");
+  }
+
+  @Test
+  public void postNominals_stayAtEnd() throws Exception {
+    assertInverted("First Last Sr.", "Last, First Sr.");
+    assertInverted("First Last BS. Phd.", "Last, First BS. Phd.");
+  }
+
+  @Test
+  public void integration() throws Exception {
+    assertInverted("  Robert   Martin   III  esq.   ", "Martin, Robert III esq.");
+  }
+}
+```
 
 After watching the TDD tutorial and following the same practices but using
 Scala and ScalaTest instead of Java and JUnit I got the following result:
 
-<script src="https://gist.github.com/sortega/5841506.js"> </script>
+*[NameInverter.scala](https://gist.github.com/sortega/5841506)*
+
+```scala
+package cleancode
+
+object NameInverter {
+
+  def apply(name: String): String =
+    swapFirstAndLast(splitName(name).dropWhile(isHonorific)).mkString(" ")
+
+  def swapFirstAndLast(parts: List[String]) = parts match {
+    case first :: last :: postNominals => last + "," :: first :: postNominals
+    case _ => parts
+  }
+
+  private def splitName(name: String) = name.trim().split("\\s+").toList
+
+  private def isHonorific(word: String) = word.matches("Mr\\.|Ms\\.")
+}
+```
+
+*[NameInverterTest.scala](https://gist.github.com/sortega/5841506)*
+
+```scala
+package cleancode
+
+import org.scalatest.FlatSpec
+import org.scalatest.matchers.MustMatchers
+
+class NameInverterTest extends FlatSpec with MustMatchers  {
+
+  "The name inverter" must "return empty string given an empty string" in {
+    NameInverter("") must be ("")
+  }
+
+  it must "return simple names as they are" in {
+    NameInverter("Name") must be ("Name")
+  }
+
+  it must "return remove extra spaces" in {
+    NameInverter(" Name  ") must be ("Name")
+  }
+
+  it must "return last, first for full names" in {
+    NameInverter("First Last") must be ("Last, First")
+  }
+
+  it must "ignore honorifics" in {
+    NameInverter("Mr. First Last") must be("Last, First")
+    NameInverter("Ms. First Last") must be("Last, First")
+  }
+
+  it must "preserve post nominals at the end" in {
+    NameInverter("First Last Sr.") must be ("Last, First Sr.")
+    NameInverter("First Last BS. Phd.") must be ("Last, First BS. Phd.")
+  }
+
+  it must "do all the things above for the same name" in {
+    NameInverter("  Mr. Robert   Martin   III  esq.   ") must be ("Martin, Robert III esq.")
+  }
+}
+```
 
 Line counts meets our expectations.  This is explained in Odersky's book by
 simply stating that Scala is *higher-level* than Java but, in my opinion, we
@@ -113,6 +300,6 @@ relative merits of the functional-language features that are slowly pouring
 unto the mainstream.
 
 
-[^scala]: Programming in Scala, Odersky et al, Artima. [Available at Amazon.](http://www.amazon.com/Programming-Scala-Comprehensive-Step-Step/dp/0981531644)
+[^scala]: Programming in Scala, Odersky et al, Artima. [Available at Amazon.](https://www.amazon.com/Programming-Scala-Comprehensive-Step-Step/dp/0981531644)
 [^cc]: *Clean Code Episode 19, Part I: Advanced TDD* <http://www.cleancoders.com/codecast/clean-code-episode-19-p1/show> The whole video series is very interesting and funny to watch!
-[^sicp]: *Structure and Interpretation of Computer Programs*, Abelson, H. and Sussman, G.J. Full text for free at <http://mitpress.mit.edu/sicp/>
+[^sicp]: *Structure and Interpretation of Computer Programs*, Abelson, H. and Sussman, G.J. Full text for free at <https://mitpress.mit.edu/sicp/>

@@ -5,7 +5,6 @@ summary: "A post-mortem of my first change to the Ruby codebase at JT"
 category: development
 tags: [ruby, postmortem]
 ---
-{% include JB/setup %}
 
 In my new job at [JT][jt] I'm very fortunate of working in a team in which
 different technologies, disciplines and experience levels are melted together.
@@ -18,7 +17,7 @@ The first opportunity for doing so was to take ownership of the
 [Ansible][ansible] scripts that deploy the services of our team. It is quite
 fulfilling to see how we are getting closer to the devops ideals.
 
-[ansible]: http://www.ansible.com/
+[ansible]: https://www.ansible.com/
 
 This crash-course on Ansible was intense but having used Puppet in the past
 not so traumatic. A bigger challenge lies on the fact that 80% of JT's
@@ -55,7 +54,7 @@ commit those knowledge pills to my memory during the following days[^anki].
 [^anki]: Space-repetition systems like [Anki][anki] feel like cheating. Don't tell anyone.
 
 [deliberate]: /tags/#deliberate-practice-ref
-[neo]: http://www.rubykoans.com/
+[neo]: https://www.rubykoans.com/
 [meta]: https://github.com/sathish316/metaprogramming_koans
 [anki]: http://ankisrs.net/
 
@@ -88,7 +87,7 @@ generated in production boxes. Other colleagues taught me useful thinks like
 remained inscrutable for hours.
 
 [jfcalvo]: https://twitter.com/jfcalvo
-[pry]: http://pryrepl.org/
+[pry]: https://pryrepl.org/
 [francesc]: https://twitter.com/francesc_pla
 
 Did I finally give up on the test and implemented the change right

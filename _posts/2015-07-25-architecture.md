@@ -5,7 +5,6 @@ summary: "Death and rebirth of the architecture metaphor"
 category: development
 tags: [design]
 ---
-{% include JB/setup %}
 
 The software world is rife with colorful metaphors, so rich in fact
 that the following except from Code Complete[^cc] wont surprise any
@@ -122,5 +121,5 @@ limiting, misleading or just damaging. Choose them with care.
 [^cc]: [Code Complete][code-complete], Chapter 2: Common Software Metaphors by Steve McConnell
 [perrotta]: https://www.youtube.com/watch?v=9IPn5Gk_OiM
 [code-complete]: http://cc2e.com/
-[code-design]: http://www.developerdotstar.com/mag/articles/reeves_design.html
+[code-design]: https://www.developerdotstar.com/mag/articles/reeves_design.html
 [ram]: https://www.youtube.com/watch?v=NdREEcfaihg

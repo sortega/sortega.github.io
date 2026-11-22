@@ -5,7 +5,6 @@ summary: "Can you tri-force?"
 category: development
 tags: [fp, kata, books]
 ---
-{% include JB/setup %}
 
 Recently, a group of coworkers and me have published [a book][historias] on
 various themes around development very much in the style of the famous 97
@@ -91,7 +90,60 @@ readability.  The functional style can help here by the following means:
 The result of applying this principles using my last toy language, Scala,
 follow this principles.
 
-<script src="https://gist.github.com/sortega/5941704.js"> </script>
+*[Tree.scala](https://gist.github.com/sortega/5941704)*
+
+```scala
+package xmas
+
+object Tree {
+  def apply(n: Int) = {
+    val width = n * 2 - 1
+    def center(line: String) = {
+      val padding = " " * ((width - line.length) / 2)
+      padding ++ line ++ padding
+    }.mkString
+    def line(row: Int) = row * 2 + 1
+    center("*") +: Seq.tabulate(n) { row => center("0" * line(row)) }
+  }
+}
+```
+
+*[TreeTest.scala](https://gist.github.com/sortega/5941704)*
+
+```scala
+package xmas
+
+import org.scalatest.matchers.MustMatchers
+import org.scalatest.FlatSpec
+
+class TreeTest extends FlatSpec with MustMatchers{
+
+  "An empty tree" must "have just a star" in {
+    Tree(0) must equal (Seq("*"))
+  }
+
+  "A minimal tree" must "have a star and a zero" in {
+    Tree(1) must equal (Seq("*", "0"))
+  }
+
+  "A 2-tree" must "have 3 rows and 3 columns" in {
+    Tree(2) must equal (Seq(" * ",
+                            " 0 ",
+                            "000"))
+  }
+
+  "A 5-tree" must "have 6 rows and 9 columns" in {
+    Tree(5) must equal (Seq(
+    "    *    ",
+    "    0    ",
+    "   000   ",
+    "  00000  ",
+    " 0000000 ",
+    "000000000"
+    ))
+  }
+}
+```
 
 As you can see, looping has been replaced by the higher-order function
 `Seq.tabulate` that accept a function of type `Int => T` to fill a sequence,
@@ -112,9 +164,9 @@ and higher order with Haskell by [Ignacio Blasco][elnopintan] and Clojure by
 [me][me].
 
 
-[historias]: http://www.lulu.com/shop/alberto-de-vega-luna-and-rafael-de-las-heras-del-dedo-and-carlos-domingo-soriano-and-juan-lambea-rueda/historias-de-developers/ebook/product-21088065.html
+[historias]: https://www.lulu.com/shop/alberto-de-vega-luna-and-rafael-de-las-heras-del-dedo-and-carlos-domingo-soriano-and-juan-lambea-rueda/historias-de-developers/ebook/product-21088065.html
 [juandebravo]: https://twitter.com/juandebravo
-[97things]: http://programmer.97things.oreilly.com/wiki/index.php/97_Things_Every_Programmer_Should_Know
+[97things]: https://programmer.97things.oreilly.com/wiki/index.php/97_Things_Every_Programmer_Should_Know
 [canales]: https://twitter.com/kallaghaan
 [elnopintan]: https://twitter.com/elnopintan
 [me]: https://twitter.com/_sortega

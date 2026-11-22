@@ -5,7 +5,6 @@ summary: "Functional patterns in the real world"
 category: development
 tags: [design, fp, patterns]
 ---
-{% include JB/setup %}
 
 Recently, design patterns are terribly popular, especially on job interviews,
 so let's take a look at its [Wikipedia entry][wiki]:
@@ -19,10 +18,10 @@ There are [many][apprenticeship] [good][enterprise] [books][gof] and
 [articles][c2] on design patterns but you cannot reap the benefits just by
 reading about them.
 
-[gof]: http://www.amazon.es/Design-Patterns-Elements-Reusable-Object-Oriented/dp/0201633612/ref=sr_1_1?ie=UTF8&qid=1438527549&sr=8-1&keywords=design+patterns
-[enterprise]: http://www.amazon.com/Patterns-Enterprise-Application-Architecture-Martin/dp/0321127420/ref=sr_1_1?s=books&ie=UTF8&qid=1438527655&sr=1-1&keywords=enterprise+design+patterns
-[apprenticeship]: http://www.amazon.com/Apprenticeship-Patterns-Guidance-Aspiring-Craftsman/dp/0596518382/ref=sr_1_8?s=books&ie=UTF8&qid=1438527708&sr=1-8&keywords=refactoring+design+patterns
-[c2]: http://c2.com/cgi/wiki?DesignPatterns
+[gof]: https://www.amazon.es/Design-Patterns-Elements-Reusable-Object-Oriented/dp/0201633612/ref=sr_1_1?ie=UTF8&qid=1438527549&sr=8-1&keywords=design+patterns
+[enterprise]: https://www.amazon.com/Patterns-Enterprise-Application-Architecture-Martin/dp/0321127420/ref=sr_1_1?s=books&ie=UTF8&qid=1438527655&sr=1-1&keywords=enterprise+design+patterns
+[apprenticeship]: https://www.amazon.com/Apprenticeship-Patterns-Guidance-Aspiring-Craftsman/dp/0596518382/ref=sr_1_8?s=books&ie=UTF8&qid=1438527708&sr=1-8&keywords=refactoring+design+patterns
+[c2]: https://c2.com/cgi/wiki?DesignPatterns
 
 A prerequisite for truly assimilating patterns is to have a prior background:
 having experience the problem in its context and, somehow solved or

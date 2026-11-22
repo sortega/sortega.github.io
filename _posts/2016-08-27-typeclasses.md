@@ -5,14 +5,13 @@ summary: "Introduction to the concept of type class guided by code samples"
 category: development
 tags: [scala, patterns, design]
 ---
-{% include JB/setup %}
 
 Have you ever wondered what is the essence of object-oriented programming? Some
 people will tell you that object orientation is a [non-concept plagued by
 epistemological problems][runar] while most of the people will pick different,
 sometimes incompatible things.
 
-[runar]: http://blog.higher-order.com/blog/2008/12/04/no-such-thing/
+[runar]: https://blog.higher-order.com/blog/2008/12/04/no-such-thing/
 
 As Paul Graham [points out][graham], the vague concept of OO is typically a
 subset of encapsulation, protection, several kinds of polymorphism,
@@ -22,7 +21,7 @@ words:
 > Because OO is a moving target, OO zealots will choose some subset of this menu
 > by whim and then use it to try to convince you that you are a loser.
 
-[graham]: http://www.paulgraham.com/reesoo.html
+[graham]: https://www.paulgraham.com/reesoo.html
 
 This very old quote of [Alan Perlis][perlis] can be understood as a critique of
 the object-oriented style:
@@ -48,7 +47,7 @@ programming language, Clojure. With a couple of functions from the about
 express almost any collection transformation function you ever need to
 write[^4clojure].
 
-[seqs]: http://clojure.org/reference/sequences
+[seqs]: https://clojure.org/reference/sequences
 [^4clojure]: I realized that by solving most problems in [4clojure](https://www.4clojure.com) that way.
 
 However, doing this with classical polymorphism is only easy when you control

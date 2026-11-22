@@ -4,59 +4,46 @@ email:       sortega@refeed.org
 author:      Sebastián Ortega
 description: "Talk is so easy"
 baseurl:     ""
-url:         "http://sortega.github.io"
+url:         "https://sortega.github.io"
+lang:        en
 date_format: "%b %-d, %Y"
 
 # Google services
-#google_analytics: 'UA-42278464-1'
 google_verification: 'aBwjDuS1eeDKWj3rp9cuny1nbOweBDdXwFTeMDwU6oM'
 
 # Optional features
 animated:           false
 show_related_posts: false
-show_post_footers:  false
 show_social_icons:  true
 
 # Disqus post comments
 # (leave blank to disable Disqus)
 disqus_shortname: da-code
 
-# Social icons
-github_username: sortega
-bitbucket_username:
-stackoverflow_id:
-twitter_username: _sortega
-google_plus_id:
+# Social icons (leave blank to hide)
+github_username:   sortega
+twitter_username:  _sortega
 linkedin_username: sortega
-angellist_username:
-medium_id:
-bitcoin_url:
-paypal_url:
-flattr_button:
-
-# Post sharing icons
-show_sharing_icons: false
-share_text: 'Share this post!'
-# Change to 'true' to enable individual icons
-share_facebook: false
-share_twitter: true
-share_googleplus: false
-share_linkedin: false
-share_digg: false
-share_tumblr: false
-share_reddit: false
-share_stumbleupon: false
-share_hackernews: false
 
 # Build settings
-markdown:     kramdown
-redcarpet:
-  extensions: ['smart', 'tables', 'with_toc_data']
-permalink:    pretty
-paginate:     4
+markdown:  kramdown
+permalink: pretty
+paginate:  4
 sass:
-  compressed: true
+  style: compressed
+  sourcemap: never
 
 plugins:
   - jekyll-paginate
   - jekyll-sitemap
+  - jekyll-feed
+
+exclude:
+  - README.md
+  - LICENSE.txt
+  - Rakefile
+  - .ruby-version
+  # Image/diagram sources kept next to the published assets
+  - "assets/**/*.xcf"
+  - "assets/**/*.key"
+  - "assets/**/*.dot"

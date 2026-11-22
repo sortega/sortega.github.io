@@ -6,7 +6,6 @@ summary: "Introduction to the pick-a-number game from The art of the strategy"
 category: development
 tags: [deliberate-practice, scala]
 ---
-{% include JB/setup %}
 
 This is the first article of a series about a problem I have been
 working on lately as part of my [deliberate practice][practice]
@@ -18,7 +17,7 @@ please both children and adults.
 <div style="width: 100%; margin: 1em 0; text-align: center">
     <img src="/assets/picking_guessing/fat-people.jpg" style="width: 80%" alt="Message!" />
     <p style="text-align: center">Those fat people are a message to the adults watching 
-    <a href="http://www.imdb.com/title/tt0910970/?ref_=fn_al_tt_1">Wall-e</a>.</p>
+    <a href="https://www.imdb.com/title/tt0910970/?ref_=fn_al_tt_1">Wall-e</a>.</p>
 </div>
 
 # Background on the problem
@@ -118,7 +117,7 @@ What would you have implemented? How moving from isolated matches to
 sequential ones whould have changed your strategy? More on this in the next
 post.
 
-[^1]: Not as violent as [robocode](http://robocode.sourceforge.net/)
+[^1]: Not as violent as [robocode](https://robocode.sourceforge.net/)
 
 [practice]: /peopleware/2015/04/21/deliberate_practice/
 [art]: http://www.artofstrategy.net/

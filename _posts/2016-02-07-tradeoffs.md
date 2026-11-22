@@ -5,7 +5,6 @@ summary: "One trade-off to consider in the static versus dynamic debate"
 category: development
 tags: [design]
 ---
-{% include JB/setup %}
 
 Recently I've been involved in a lot of discussions about dynamic
 versus static type systems[^debating]. It is very difficult to have
@@ -15,7 +14,7 @@ programming language design space, differences in vocabulary, group
 thinking, emotions running amuk[^amuk]... 
 
 [^debating]: We had a [podcast episode][nl2], a debate at JobAndTalent, coffee discussions and some mailing list threads...
-[nl2]: http://www.spreaker.com/user/nacionlumpen/nl2-dinamico-vs-estatico-eterno-empate
+[nl2]: https://www.spreaker.com/user/nacionlumpen/nl2-dinamico-vs-estatico-eterno-empate
 [^amuk]: We developers are passionate about our tools in an exceptional way. Can you imagine a street sweeper spending the weekend configuring its new broom?
 
 In the end people don't pay much attention to other people's points
@@ -45,7 +44,7 @@ in an article about design principles[^design]:
 > have no conceptual relationship with the area that was changed.
 
 [^design]: [Design Principles and Design Patterns][dpdp], Robert C. Martin, 2000.
-[dpdp]: http://mil-oss.org/resources/objectmentor_design-principles-and-design-patterns.pdf
+[dpdp]: https://mil-oss.org/resources/objectmentor_design-principles-and-design-patterns.pdf
 
 To keep things concrete, we can use an imaginary codebase with the
 same characteristics as the typical system you can find in real life.
@@ -69,7 +68,7 @@ the [Refactoring book][refactoring].
 
 [shotgun]: http://www.c2.com/cgi/wiki?ShotgunSurgery
 [mikado]: https://pragprog.com/magazines/2010-06/the-mikado-method
-[refactoring]: http://martinfowler.com/books/refactoring.html
+[refactoring]: https://martinfowler.com/books/refactoring.html
 
 On the other hand, the same codebase could be written in a dynamically
 typed language. The same far-from-ideal design will pose significant

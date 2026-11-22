@@ -10,27 +10,23 @@
 * @license MIT
 */
 
-@import 'variables';
+@use 'basscss';
 
-@import 'basscss';
+@use 'base';
 
-@import 'base';
-
-@import 'links';
-@import 'positions';
-@import 'clearfix';
-@import 'code';
-@import 'forms';
-@import 'typography';
-@import 'header';
-@import 'tables';
-@import 'animations';
-@import 'tables';
-@import 'footer';
-@import 'social-icons';
-@import 'blockquotes';
-@import 'posts';
-@import 'media-queries';
-@import 'gists';
-@import 'measure';
-@import 'pagination';
+@use 'links';
+@use 'positions';
+@use 'clearfix';
+@use 'code';
+@use 'forms';
+@use 'typography';
+@use 'header';
+@use 'tables';
+@use 'animations';
+@use 'footer';
+@use 'social-icons';
+@use 'blockquotes';
+@use 'posts';
+@use 'media-queries';
+@use 'measure';
+@use 'pagination';

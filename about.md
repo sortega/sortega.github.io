@@ -18,4 +18,4 @@ any of the posts.
 
 This blog is powered by Jekyll and styled with the
 [pixyll](https://github.com/johnotander/pixyll) theme by [John
-Otander](http://johnotander.com).
+Otander](https://johnotander.com).

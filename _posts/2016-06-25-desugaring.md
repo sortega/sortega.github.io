@@ -5,7 +5,6 @@ summary: "A deliberate practice exercise for the Scala programmer"
 category: development
 tags: [scala, deliberate-practice, kata]
 ---
-{% include JB/setup %}
 
 Case classes and objects are the bread and butter of daily Scala programming
 and, therefore, an important topic for the newcomer programmer. It has dawned

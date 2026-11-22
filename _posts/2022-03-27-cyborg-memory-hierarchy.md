@@ -6,7 +6,6 @@ date: 2022-03-27 12:00
 category: other
 tags: [concept, memory]
 ---
-{% include JB/setup %}
 
 Computers have the need to store huge amounts of information and, at the same time, being able to access that memory 
 at blazingly fast rates. This poses the problem of how to get a fast and large memory when hardware memories are either fast, like registers or L1 cache lines; or big, like hard drives or solid state drives.
@@ -144,7 +143,7 @@ myriad ways, leading to serendipitous connections bringing a deeper understandin
 _zettel_ is German for note while _kasten_ means box.
 
 <div style="margin: 1em 0; text-align: center">
-    <img src="/assets/cyborg/zettlekasten.png" 
+    <img src="/assets/cyborg/zettlekasten.webp" 
          alt="Drawing of furniture to hold index cards in small drawers"
          style="width: 80%"/>
     <p style="text-align: center; font-size: 90%">
@@ -199,12 +198,12 @@ implement one for yourself I am very interested in knowing about your experience
 [anki]: https://apps.ankiweb.net/
 [calibre]: https://calibre-ebook.com/
 [chunking]: https://en.wikipedia.org/wiki/Chunking_(psychology)
-[creativity]: http://www.pearlleff.com/in-praise-of-memorization
+[creativity]: https://www.pearlleff.com/in-praise-of-memorization
 [gwern]: https://www.gwern.net/Spaced-repetition#how-much-to-add
 [gwern_search]: https://www.gwern.net/Search
 [jobs]: https://youtu.be/ob_GX50Za6c
 [lifehack_search]: https://www.lifehack.org/articles/technology/20-tips-use-google-search-efficiently.html
-[ltm]: http://augmentingcognition.com/ltm.html
+[ltm]: https://augmentingcognition.com/ltm.html
 [mem_hier]: https://en.wikipedia.org/wiki/Memory_hierarchy
 [persistence_hunting]: https://en.wikipedia.org/wiki/Persistence_hunting
 [peak]: https://www.goodreads.com/book/show/26312997-peak

@@ -5,7 +5,6 @@ summary: "Extending the guarantees your case classes provides you."
 category: development
 tags: [design, scala, patterns]
 ---
-{% include JB/setup %}
 
 Case classes and objects are one of the features of Scala that bring the most
 benefit with the least added complexity. Having these value classes baked in the

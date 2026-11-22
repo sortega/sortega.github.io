@@ -5,7 +5,6 @@ summary: "Give Ammonite super-powers to your Finatra server"
 category: development
 tags: [scala]
 ---
-{% include JB/setup %}
 
 <div style="width: 80%; margin: 1em auto; text-align: center">
     <img src="/assets/embed-ammonite/finatra-meets-ammonite.png" alt="Finatra meets Ammonite"/>
@@ -38,7 +37,7 @@ Importing ``$ivy.`org.scalaz::scalaz-core:7.2.23` `` is equivalent to adding
 `"org.scalaz" %% "scalaz-core" % "7.2.23"` to SBT's `libraryDependencies`.
 
 
-[li-haoyi]: http://www.lihaoyi.com/
+[li-haoyi]: https://www.lihaoyi.com/
 [ammonite]: https://ammonite.io/
 
 

@@ -5,7 +5,6 @@ summary: "Moving the decorator pattern to compile time"
 category: development
 tags: [design, scala, patterns]
 ---
-{% include JB/setup %}
 
 Scala is a never ending source of new syntax, tools and ideas. Some of them are
 the bread and butter of the daily work (like cases classes, sealed traits and
@@ -19,7 +18,7 @@ application is a "cake" in which layered components, the "layers", are baked
 in... at compile time. Jonas Bonér has a really [nice explanation][cake] of this
 pattern so I'm going just to sketch the key points to make my point.
 
-[cake]: http://jonasboner.com/real-world-scala-dependency-injection-di/
+[cake]: https://jonasboner.com/real-world-scala-dependency-injection-di/
 
 <div style="margin: 1em 0; text-align: center">
     <img src="/assets/stackable/cake.jpg"
