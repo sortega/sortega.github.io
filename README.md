@@ -6,8 +6,8 @@ Source of my blog at <https://sortega.github.io>, built with
 
 ## Writing
 
-    rake post['My new post']    # creates _posts/YYYY-MM-DD-my-new-post.md
-    rake draft['My new draft']  # creates _drafts/my-new-draft.md
+    rake 'post[My new post]'    # creates _posts/YYYY-MM-DD-my-new-post.md
+    rake 'draft[My new draft]'  # creates _drafts/my-new-draft.md
 
 ## Previewing locally
 

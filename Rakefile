@@ -1,7 +1,7 @@
 drafts_dir = '_drafts'
 posts_dir  = '_posts'
 
-# rake post['my new post']
+# rake 'post[my new post]' (quoted so zsh does not glob the brackets)
 desc 'create a new post'
 task :post, :title do |t, args|
   if args.title
@@ -28,7 +28,7 @@ task :post, :title do |t, args|
 #  system ("#{ENV['EDITOR']} #{filename}")
 end
 
-# usage: rake draft['my new draft']
+# usage: rake 'draft[my new draft]'
 desc 'create a new draft post'
 task :draft, :title do |t, args|
   if args.title
