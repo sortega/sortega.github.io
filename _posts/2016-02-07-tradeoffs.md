@@ -11,21 +11,21 @@ versus static type systems[^debating]. It is very difficult to have
 constructive discussions about this subject because it touches
 personal identification with tools, lack of knowledge about the
 programming language design space, differences in vocabulary, group
-thinking, emotions running amuk[^amuk]... 
+thinking, emotions running amok[^amuk]... 
 
 [^debating]: We had a [podcast episode][nl2], a debate at JobAndTalent, coffee discussions and some mailing list threads...
 [nl2]: https://www.spreaker.com/user/nacionlumpen/nl2-dinamico-vs-estatico-eterno-empate
 [^amuk]: We developers are passionate about our tools in an exceptional way. Can you imagine a street sweeper spending the weekend configuring its new broom?
 
 In the end people don't pay much attention to other people's points
-and when the time for conclusion arrive a variant of *"there are
+and when the time for conclusion arrives a variant of *"there are
 trade-offs, languages are tools and you should pick the one matching
 your problem"* and saying goodbye.
 
 What leaves me deeply unsatisfied is listening to such sensible final
 remarks but not having spent most of the time discussing the
 trade-offs! I refuse thinking those remarks are polite but empty
-sentences not really meant and I blame it just lack of focus.
+sentences not really meant and I blame it just on lack of focus.
 
 Leading by example, let's focus on one important trade-off we face when
 we move through the dynamic-static axis: rigidity versus
@@ -48,7 +48,7 @@ in an article about design principles[^design]:
 
 To keep things concrete, we can use an imaginary codebase with the
 same characteristics as the typical system you can find in real life.
-Adding features to such codebase is not just writing more code since
+Adding features to such a codebase is not just writing more code since
 you need to make changes to the existing design to accommodate for the
 new code.
   
@@ -56,13 +56,13 @@ Those changes are more costly as the codebase grows (more than
 linearly) and, critically, can become astronomical due to poor code
 quality.
 
-On one hand, if you real-life tech-indebted system is written in a
+On one hand, if your real-life tech-indebted system is written in a
 statically typed language, you will face significant rigidity. The
 reason is that modifying a tightly coupled module can mean modifying
 many, many files in a so called [shotgun surgery][shotgun] because
 dependencies are explicit and checked at compile time. Depending on
 the environment you won't be able to run tests unless everything
-compiles again, making it even more hideous. You can alleviate you
+compiles again, making it even more hideous. You can alleviate your
 pain with tools like the [mikado method][mikado] and the stuff in
 the [Refactoring book][refactoring].
 
@@ -86,10 +86,10 @@ the whole design (at the expense of inconsistency).
 Assuming all other things are equal[^ceteris], how to pick programming
 languages based on this trade-off?
 
- - System size. As the system grow in size and complexity dependencies
-   will be more remote. Here rigidity is a win as it signal when to
+ - System size. As the system grows in size and complexity dependencies
+   will be more remote. Here rigidity is a win as it signals when to
    invest in scaling the design.
- - System critically. Prefer fragility for non-critical, throwaway
+ - System criticality. Prefer fragility for non-critical, throwaway
    systems aimed at demonstrating concepts.
  - System longevity. The more fungible the codebase the more fragility
    you can tolerate.

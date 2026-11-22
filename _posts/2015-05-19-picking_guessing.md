@@ -64,11 +64,11 @@ idea before continuing.
 The objective of this programming exercise was to create a program that would
 be able to play either role of the game using the language and techniques that
 each participant would choose as tools. To make every program understand each
-other all of them were required to be a simple text-based line-oriented
+other all of them were required to be simple text-based line-oriented
 command line applications: the greatest common denominator of interfaces.
 
 The only argument for the command is just the role to adopt, either
-"pick" or "guess". Then, the interaction consists on reading and
+"pick" or "guess". Then, the interaction consists of reading and
 writing lines of text through standard I/O.
 
 When picking numbers, a player just prints the chosen numbers and then
@@ -114,7 +114,7 @@ times (10k as guesser, 10k as picker) to tame the inherent randomness of the
 game.
 
 What would you have implemented? How moving from isolated matches to
-sequential ones whould have changed your strategy? More on this in the next
+sequential ones would have changed your strategy? More on this in the next
 post.
 
 [^1]: Not as violent as [robocode](https://robocode.sourceforge.net/)

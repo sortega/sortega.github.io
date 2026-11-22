@@ -24,7 +24,7 @@ reading about them.
 [c2]: https://c2.com/cgi/wiki?DesignPatterns
 
 A prerequisite for truly assimilating patterns is to have a prior background:
-having experience the problem in its context and, somehow solved or
+having experienced the problem in its context and, somehow solved or
 sidestepped it.  Ideally, when you read about a pattern, you should recognize
 it as an acquaintance you have met before.  However, you can get more or
 less amazed about how close your solution was to the canonical one.
@@ -48,7 +48,7 @@ being able to implement a less idiosyncratic solution.
 Functors and monads are very common functional programming design patterns and
 they are waiting for you to carve them out of your code pretty much
 everywhere.  Once you get familiar with FP and read about these design
-patterns[^2] you develop the same intuition about this that about when to use
+patterns[^2] you develop the same intuition about this as about when to use
 a singleton.
 
 [^2]: If you approach this by reading a monad tutorial as the first step you are doomed. You need to get some field experience on FP and only then, chase the monad.
@@ -118,7 +118,7 @@ case class Cached[A](cached: A, status: CacheStatus)
 
 Now your spider-sense goes off yelling like mad at you, "monad! monad!".  In
 practical terms a monad can be seen as any *container* or *context* holding
-information (i.e. with one generic parameter) that supports and implementation
+information (i.e. with one generic parameter) that supports an implementation
 of `map` and `flatMap`[^3] that won't surprise you.
 
 [^3]: There are alternative and more formal definitions of what a monad is and the monad laws in the [Typeclassopedia][typeclassopedia].

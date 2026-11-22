@@ -12,7 +12,7 @@ Martin Odersky claims in his book *Programming in Scala*[^scala] that Scala is
 terser than Java. Practice confirms this claim as comparable listings tend to
 be a half or a third of what you need on Java (but your mileage may vary).
 
-Let's look at an example to find out what is the cause of such big difference.
+Let's look at an example to find out what is the cause of such a big difference.
 The following code is the result of a TDD tutorial by Uncle Bob[^cc]
 consisting in creating a name-inverter function able to discard honorifics
 (e.g.  Mr. or Ms.), retain post-nominals and cover several border cases.  For
@@ -215,7 +215,7 @@ class NameInverterTest extends FlatSpec with MustMatchers  {
 }
 ```
 
-Line counts meets our expectations.  This is explained in Odersky's book by
+Line counts meet our expectations.  This is explained in Odersky's book by
 simply stating that Scala is *higher-level* than Java but, in my opinion, we
 can be more precise by looking at the code from different angles:
 
@@ -223,7 +223,7 @@ can be more precise by looking at the code from different angles:
    defensive code with
    [null checks all over the place](/development/2013/07/13/nullitis/) as it
    is motivated by the first test case of the Java version.  In Scala, the
-   ubiquitous use of the `Option` type for this purpose make this unnecessary.
+   ubiquitous use of the `Option` type for this purpose makes this unnecessary.
    This removes a test case and a conditional for free!
 
  * Both JUnit and ScalaTest are internal DSLs with the advantage of not
@@ -244,14 +244,14 @@ can be more precise by looking at the code from different angles:
    should use a wrapper class for primitives, `List<Integer>`.
 
    More relevant to the code we are studying, primitive arrays are not part of
-   the collections framework and conversions as cumbersome and wordy as you
+   the collections framework and conversions are cumbersome and wordy as you
    can see in `splitNames` (`NameInverter.java:50`).  Scala designers pushed
    for a unified class hierarchy and collection framework in which all the
    types can play all the roles.  Such uniformity promotes orthogonality and
    you need to type `toList` no matter what collection you start with. Compare
    with `new ArrayList<String>(Arrays.asList(x))`.
 
- * When functions are first class and you can create functions literals
+ * When functions are first class and you can create function literals
    cheaply and pass them as arguments, lots of common collection manipulation
    patterns can be abstracted and reused.  For example, removing the
    honorifics is implemented with a conditional that removes elements of a
@@ -263,7 +263,7 @@ can be more precise by looking at the code from different angles:
    and manipulate them accordingly.  This is very data-centric and easy to
    grasp visually (to the trained eye, as everything!).
 
- * Other source of verbosity in Java comes from the lack of some methods in
+ * Another source of verbosity in Java comes from the lack of some methods in
    their APIs.  In this case the lack of something similar to `mkString`
    forces you to write loops, using `String.format` or recurring to Apache
    Commons or Guava for alternatives.
@@ -293,7 +293,7 @@ differences come from the available means of combination and abstraction.
 Richer means of combination like higher-order functions lead to terser code
 just by allowing for easier composition of more versatile modules.  Richer
 means of abstraction allow for terser code as you don't need to deal with
-irrelevant details such as looping a list to selecting some elements.
+irrelevant details such as looping a list to select some elements.
 
 In my opinion the Java-Scala contrast is a wonderful setting for measuring the
 relative merits of the functional-language features that are slowly pouring

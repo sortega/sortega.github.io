@@ -12,7 +12,7 @@ Things Every Programmer Should Know (available as [a wiki][97things]) but in
 Spanish and with longer chapters.
 
 One of the chapters accounts for a programming exercise that was proposed just
-before last year Xmas.  We were asked to create a tree with zeroes and a star
+before last year's Xmas.  We were asked to create a tree with zeroes and a star
 on the top as follows:
 
              *
@@ -36,11 +36,11 @@ nerdy stuff.
 
 We can use this small and simple problem to compare the imperative and
 functional solutions for the case in which the tree is parameterized with `n`,
-the number of stores or layers or zeroes.
+the number of stories or layers or zeroes.
 
 As an example of the imperative approach I reproduce here the submission in
-C++ of Luis Osa, a close coworker, edited to accept the number of tree stores
-as argument (see the original on the book):
+C++ of Luis Osa, a close coworker, edited to accept the number of tree stories
+as argument (see the original in the book):
 
 {% highlight cpp %}
 #include <iostream>
@@ -66,7 +66,7 @@ Three main characteristics can be highlighted:
    line by line. That is a side effect, as the returned value is 0.
  * *Looping*. Every tree line but the first is printed by a loop that
    structures the whole computation.
- * *Monolithic logic*. This simple program is structured as single monolithic
+ * *Monolithic logic*. This simple program is structured as a single monolithic
    function as it is difficult to extract worthy auxiliary functions.
 
 So far, so good and more readable than the shortest submission in GolfScript
@@ -78,17 +78,17 @@ readability.  The functional style can help here by the following means:
    sequence of tree lines instead of printing it directly as transparent
    functions can only compute results from their inputs and no other thing.
    This will save the day for the testing at the price of constructing the
-   necessary datastructures.
+   necessary data structures.
  * *Higher order functions*. Low level looping is not necessary as the
-   standard library of functions (`map`, `reduce` et al.) provide all the
+   standard library of functions (`map`, `reduce` et al.) provides all the
    "looping" patterns to be parameterized with expressions.
  * *Modular design*. Both referential transparency and the higher order
    encourage the use of small functions that factor out duplicated code. As a
    result, amounts of similar code that wouldn't raise an eyebrow in the
    imperative style are extracted and reused in FP style.
 
-The result of applying this principles using my last toy language, Scala,
-follow this principles.
+The result of applying these principles using my last toy language, Scala,
+follows these principles.
 
 *[Tree.scala](https://gist.github.com/sortega/5941704)*
 
@@ -146,19 +146,19 @@ class TreeTest extends FlatSpec with MustMatchers{
 ```
 
 As you can see, looping has been replaced by the higher-order function
-`Seq.tabulate` that accept a function of type `Int => T` to fill a sequence,
+`Seq.tabulate` that accepts a function of type `Int => T` to fill a sequence,
 in this case the sequence of tree lines.  This design can be easily upgraded
 to generate lazy or even infinite trees by changing `Seq` by `Stream`.
 
-Other important point is than several functions and values have been extracted
+Another important point is that several functions and values have been extracted
 to modularize the tree generation logic. This is easier to extend/refine with
 more details.
 
 And last but not least, a test suite is included since `Tree(n)` is very easy
 to test anyway.
 
-Some of this characteristics can be observed on different submissions you can
-find on the book: referential transparency on another Scala version by
+Some of these characteristics can be observed on different submissions you can
+find in the book: referential transparency on another Scala version by
 [Juan de Bravo][juandebravo] and an R version by [Arturo Canales][canales],
 and higher order with Haskell by [Ignacio Blasco][elnopintan] and Clojure by
 [me][me].

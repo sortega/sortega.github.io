@@ -19,7 +19,7 @@ base classes from traits just looking at the code.
 <blockquote class="twitter-tweet tw-align-center" lang="en"><p lang="en" dir="ltr">Today as part of our <a href="https://twitter.com/hashtag/jttechtalks?src=hash">#jttechtalks</a>, <a href="https://twitter.com/fillito">@fillito</a> and <a href="https://twitter.com/luisrecuenco">@luisrecuenco</a> introducing <a href="https://twitter.com/SwiftLang">@SwiftLang</a> ! <a href="https://t.co/12dRZM4R0u">pic.twitter.com/12dRZM4R0u</a></p>&mdash; JT Engineering (@jobandtalentEng) <a href="https://twitter.com/jobandtalentEng/status/689470237960486913">January 19, 2016</a></blockquote>
 
 Immediately, the slick audience asked whether the community had
-settled with some naming convention to sort this issue out.  Almost as
+settled on some naming convention to sort this issue out.  Almost as
 automatically, I saw the parallel with the old practice of using a
 prefix for member variables in C++/Java and the remarks of Uncle Bob
 in Clean Code[^cc]:

@@ -41,7 +41,7 @@ experience, there are other circumstances in which it is beneficial:
    likely to have fewer defects than individually-written code.
 
  * **To spread the word**.  Working side-by-side is a wonderful way to
-   learn from colleages not only technologies and conventions but also
+   learn from colleagues not only technologies and conventions but also
    values and team culture.
 
  * **To handle a situation**.  From time to time you have to work
@@ -50,7 +50,7 @@ experience, there are other circumstances in which it is beneficial:
    appreciate having a peer helping you to decide if you should cut
    the red or the blue wire.  By the way, many people who are
    reluctant to try pairing in normal situations opt for it during a
-   crisis in an implicit recognition of pairing effect on the rate of
+   crisis in an implicit recognition of pairing's effect on the rate of
    defects.
 
 These are some examples of when I find pairing useful but your mileage

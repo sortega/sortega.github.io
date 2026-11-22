@@ -81,7 +81,7 @@ convoluted so we might be overlooking something. How can we gain confidence?
 [sources]: http://grepcode.com/file/repository.grepcode.com/java/root/jdk/openjdk/8u40-b25/java/lang/String.java#2317
 
 Property-based testing can be a useful tool in situations like this. We can
-directly specify the property we want to rely on and let the test environment to
+directly specify the property we want to rely on and let the test environment
 generate random inputs to test it. In this case, the property we were expecting to hold expressed in plain English was:
 
 > Given any list of words (contiguous non white space), no matter how
@@ -152,13 +152,13 @@ def split(text: String): List[String] =
 {% endhighlight %}
 
 This time the tests pass (no counterexample found) and we have more confidence
-on our code supporting the property we initially were assuming. We have learned
+in our code supporting the property we initially were assuming. We have learned
 how pernicious `String.split` is. Avoid it and be very suspicious of any code
 review in which it shows up.
 
 <div style="margin: 1em 0; text-align: center">
     <img src="/assets/split/dijkstra_split.jpg"
-        alt="Disjkstra: therefore String.split is dangerous as hell"
+        alt="Dijkstra: therefore String.split is dangerous as hell"
         style="width: 80%"/>
 </div>
 

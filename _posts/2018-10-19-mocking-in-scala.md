@@ -12,7 +12,7 @@ libraries of Java and infrastructure and tooling of the JVM[^1].  Of course,
 this is not a free lunch as some gotchas of Scala come from that permeability
 to Java (like nullability, universal equality and the like).
 
-Interop, or the ability or use Java code from Scala and vice versa, works
+Interop, or the ability to use Java code from Scala and vice versa, works
 reasonably well in the Scala-calling-Java direction and not so well in the
 opposite direction and that is a conscious design decision of the language. To
 understand why, we need to deep dive in how Scala and Java share the JVM.
@@ -20,7 +20,7 @@ understand why, we need to deep dive in how Scala and Java share the JVM.
 ## Name mangling
 
 In order to execute in the JVM, `scalac` is forced to compile to the same
-bytecode and artefacts that `javac`.  Scala concepts that can be mapped
+bytecode and artefacts as `javac`.  Scala concepts that can be mapped
 directly to Java are no surprise. For instance, you are going to see something
 like `def square(n: Int): Int` as `int square(int n)` from Java. But, what
 about concepts that cannot be cleanly mapped?
@@ -33,11 +33,11 @@ object Point {
 }
 {% endhighlight %}
 
-This little snipped is going to be compiled into two classes: an unsurprising
+This little snippet is going to be compiled into two classes: an unsurprising
 `Point.class` and a more interesting `Point$.class`. Scala's compiler needs to
 generate a class for the companion object and it's using the reserved
 character `$`[^2] to avoid colliding with user defined names. This process is
-called [name mangling][mangling] and is at least as older as compilers are.
+called [name mangling][mangling] and is at least as old as compilers are.
 
 Using [javap][javap] we can take a look at the `class` files:
 
@@ -65,13 +65,13 @@ System.out.println(String.format(
 
 ## Leaky abstractions are going to leak
 
-When mangling is a leaky abstraction? If you limit yourself to calling Java
+When is mangling a leaky abstraction? If you limit yourself to calling Java
 code from Scala you need to consider mangling almost never. Almost.
 
 Recently I got bitten by this leaky abstraction[^4] while using
 [Mockito][mockito] from Scala.  For the sake of simplicity (and to avoid
 exposing my employer's <acronym title="Intellectual Property">IP</acronym>),
-let's see that we have this service interface:
+let's say that we have this service interface:
 
 {% highlight scala %}
 trait Service {
@@ -145,7 +145,7 @@ public interface Service {
 
 Wow, default arguments become new "invisible" methods with a mangled name in
 the form `<method_name>$default$<argument_pos>$`[^6].  And we are not telling
-Mockito to what to return in that case... so we get `null`.
+Mockito what to return in that case... so we get `null`.
 
 ## Workarounds and solutions
 
@@ -209,7 +209,7 @@ it should "work when using default arguments" ignore {
 Check out [this repo][repo] if you want to run this and the previous sample snippets.
 
 In conclusion, it's wonderful to piggy-back on the JVM ecosystem but sometimes
-we got bitten by leaky abstractions. It's in those cases when knowing what's
+we get bitten by leaky abstractions. It's in those cases when knowing what's
 under the hood can save you hours of frustration.
 
 [^1]: You can also parasite the Javascript ecosystem with [scala.js][scala-js] or fly by yourself with [scala native][scala-native]

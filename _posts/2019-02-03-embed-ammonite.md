@@ -41,7 +41,7 @@ Importing ``$ivy.`org.scalaz::scalaz-core:7.2.23` `` is equivalent to adding
 [ammonite]: https://ammonite.io/
 
 
-Ammonite can be [embedded][embed-doc] in other applications and I find it useful to so when
+Ammonite can be [embedded][embed-doc] in other applications and I find it useful to do so when
 developing [Finatra][finatra] services.
 
 There are two interesting ways of doing the integration: as a **local development console** for 
@@ -74,7 +74,7 @@ addCommandAlias("run-with-console", "test:runMain ammonite.integration.ConsoleLa
 As you can see, we are using the `ammonite.integration` package. This is important because we need
 to use some definitions that are package-private and only available from such package.
 
-Then, you should create the launcher class. It should similar to your actual entry point (usually a
+Then, you should create the launcher class. It should be similar to your actual entry point (usually a
 server class extending from `com.twitter.finatra.http.HttpServer` and a handful of Guice modules)
 but instantiating Ammonite.
 
@@ -129,8 +129,8 @@ conversions here. This prelude allows me to easily use services returning `Futur
 {% endhighlight %}
 
 Finally, we instantiate the console. Note that we are exposing the Guice dependency injector so
-we can lookup any component of our service in the console. For common things we can directly bind 
-then to a name, exactly like the sample `FooService` is bound to `foo`.
+we can look up any component of our service in the console. For common things we can directly bind 
+them to a name, exactly like the sample `FooService` is bound to `foo`.
 
 {% highlight scala %}
 $ sbt run-with-console
@@ -166,13 +166,13 @@ _Et voilà_, no need to miss the Rails console anymore.
 ## Remote Ammonite powers
 
 The other interesting way to integrate Ammonite into your service is as a remote console. That way
-you can connect to a remote server in the stating or even production machines and fiddle with them.
+you can connect to a remote server in the staging or even production machines and fiddle with them.
 Maybe not a very good idea... but power to the people!
 
 I'm going to demonstrate this approach by introducing a pluggable Guice module that you can include
 or not in your server to enable or disable the server.
 
-We will need an additional dependency but this time will have compile scope instead of test scope.
+We will need an additional dependency but this time it will have compile scope instead of test scope.
 
 {% highlight scala %}
 libraryDependencies ++= Seq(
@@ -248,7 +248,7 @@ Note also, how the injector and some services can be also bound for the session.
 
 We need also to start/stop the server using some lifecycle callback methods.
 
-With this in place, we can SSH and enjoy of the same interactive experience as before but
+With this in place, we can SSH and enjoy the same interactive experience as before but
 potentially from the other side of the world:
 
 {% highlight scala %}

@@ -7,8 +7,8 @@ tags: [java]
 ---
 
 Selection processes for software developers can get very
-colorful. Sometimes, lots of weird stuff unrelated with the actual job
-get asked by people that can't tell apart code from magic spells.
+colorful. Sometimes, lots of weird stuff unrelated to the actual job
+gets asked by people that can't tell apart code from magic spells.
 
 However, what intrigues me the most are the nonsensical "technical"
 questions made by allegedly technical interviewers.
@@ -24,7 +24,7 @@ asking for many different versions?
 
 [FizzBuzz]: https://blog.codinghorror.com/why-cant-programmers-program/
 
-The funny thing is that the job opening was related with Java
+The funny thing is that the job opening was related to Java
 development and thanks to the accidental complexity of arrays vs
 collections and the streams of Java 8 you can have many, many ways of
 summing numbers. For example:

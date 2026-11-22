@@ -10,13 +10,13 @@ tags: [osx, kmonad, keyboard]
 Since I got the Advantage 360 keyboard I've been experimenting with keyboard
 customizations, and I've found homerow mods to be a very comfortable way to
 use shortcuts at scale without having to move your hands from the home row. The
-idea is use the `asdf` and `jkl;` keys as modifiers when pressed in combination 
+idea is to use the `asdf` and `jkl;` keys as modifiers when pressed in combination 
 with other keys but as regular keys when pressed alone ([longer explanation
-here](precondition_homerow_mods)). Once you get used to it, you feel you have 
+here][precondition_homerow_mods]). Once you get used to it, you feel you have 
 one hand tied to your back when you use a regular keyboard.
 
 Unfortunately, I cannot customize the integrated keyboard of my MacBook laptop
-using [ZMK](zmk) or [QMK](qmk), so I had to find another way. I found
+using [ZMK][zmk] or [QMK][qmk], so I had to find another way. I found
 [KMonad][kmonad], a program that intercepts your keyboard taps and modifies
 them according to a configuration file written in pseudo-lisp.
 
@@ -47,7 +47,7 @@ them according to a configuration file written in pseudo-lisp.
    for more details.
    ```
    (defcfg
-       ;; Limit KMonad to the integrated keybboard, use (iokit-name) to apply to all
+       ;; Limit KMonad to the integrated keyboard, use (iokit-name) to apply to all
        input  (iokit-name "Apple Internal Keyboard / Trackpad")
        output (kext)
        

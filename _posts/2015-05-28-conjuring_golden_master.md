@@ -15,8 +15,8 @@ this because the point is to focus on one aspect and improve at it.
 
 Last week I [paired][pairing] with [Omar](https://twitter.com/oagudow)[^1] to
 work on the [Gilded Rose problem][gildedrose] ([our code][code]).  This
-problem is extraordinary, not because of being unrelated with coding, but for
-its starting point.  Your mission consists on adding a simple case to a
+problem is extraordinary, not because of being unrelated to coding, but for
+its starting point.  Your mission consists of adding a simple case to a
 smelly, highly-nested spaghetti mass of legacy code.  The focus is to learn
 how to modify existing code in very bad shape with no tests to back you up,
 just like the typical working day of the less fortunate developers[^2].
@@ -33,14 +33,14 @@ hide in your changes.
     <p style="text-align: center">
       Hands on approach: don't let lack of tests delay you.<br/>
       Lessons from
-      <a href="https://www.imdb.com/title/tt0375466/?ref_=fn_al_tt_2">Takeshi's Clastle</a>
+      <a href="https://www.imdb.com/title/tt0375466/?ref_=fn_al_tt_2">Takeshi's Castle</a>
     </p>
 </div>
 
 The next idea coming into the mind might be to extract pieces from the
 spaghetti mass and provide unit tests for them.  This is also risky because
 you don't get test coverage until you extract the pieces and by then you might
-have screw up.  The recommended approach is to produce an integrated
+have screwed up.  The recommended approach is to produce an integrated
 regression test that is created by producing as many random inputs as possible
 and keeping the results of the original code as the truth.  This relation of
 inputs and outputs that substitutes our understanding of the code while
@@ -50,7 +50,7 @@ refactoring is known as the golden master[^3].
     <img src="/assets/golden_master/golden_master.jpg"
          alt="The golden master" style="width: 200px"/>
     <p style="text-align: center">
-      All praise to the might golden master.<br/>
+      All praise to the mighty golden master.<br/>
       (Actually a <a href="https://legoindianajones.wikia.com/wiki/Golden_Idol">lego idol</a>)
     </p>
 </div>
@@ -91,8 +91,8 @@ val daysToPass = Gen.posNum[Int]
 
  * **Properties.** Instead of defining concrete inputs and outputs, you define
    the properties (in the sense of rules or laws) that the code should satisfy
-   and it is the test runner job to find a counterexample by generating inputs.
-   In out case, we use a copy of the original algorithm, `GoldenMaster`, to
+   and it is the test runner's job to find a counterexample by generating inputs.
+   In our case, we use a copy of the original algorithm, `GoldenMaster`, to
    detect any regression.  In other words, our property is *"The refactored
    gilded rose should behave like the golden master"*:
 
@@ -113,7 +113,7 @@ val daysToPass = Gen.posNum[Int]
  * **Counterexample minimization.** Once the test runner finds a counterexample
    it tries to find a smaller input that also violates the same property.
    This is important to make this testing strategy useful. A failed test
-   showing hundreds of randoms items of different types can be very difficult
+   showing hundreds of random items of different types can be very difficult
    to understand and fix.  Thanks to the minimization process you usually get
    error messages with just one element and small numbers and strings are
    involved. Note the "shrink" labels in this example:

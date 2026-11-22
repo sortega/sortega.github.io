@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Building a strong case (class)"
-summary: "Extending the guarantees your case classes provides you."
+summary: "Extending the guarantees your case classes provide you."
 category: development
 tags: [design, scala, patterns]
 ---
@@ -30,7 +30,7 @@ whatever property we enforce at the constructor will be an invariant.
     build a strong case like no one else.
 </div>
 
-Let's use as example something as simple as a case class representing an even
+Let's use as an example something as simple as a case class representing an even
 number.
 
 {% highlight scala %}
@@ -55,7 +55,7 @@ java.lang.IllegalArgumentException: requirement failed: Not even: 3
 Apart from relying on run-time exceptions, the main difference with
 type-enforced guarantees is that we are spending execution cycles to check the
 property on every object creation. When the check is expensive this simple
-solution might fall sort.
+solution might fall short.
 
 We can have more control over the case class initialization by making the
 constructor private as follows.

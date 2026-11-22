@@ -8,7 +8,7 @@ tags: [java, junit, OO]
 ---
 
 Nowadays we are pretty used to instruct our powerful IDE to generate lots and
-lots of boilerplate with just a couple keystrokes.  This is specially the case
+lots of boilerplate with just a couple keystrokes.  This is especially the case
 for Java and, as a consequence, we become as blind to generated code as we used
 to be blind to banners (until we discovered [AdBlock][adblock]).
 
@@ -91,7 +91,7 @@ enough.  You can thank your IDE for this one.
 
 For the production code, this change might be costly as you need to modify all
 the signatures between this function and the code handling the exception. As
-[Michael Feathers][mfeathers] points it out in a classic book[^1], checked
+[Michael Feathers][mfeathers] points out in a classic book[^1], checked
 exceptions are not worthy for the general case because they violate the
 [OCP principle][ocp].
 

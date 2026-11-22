@@ -20,7 +20,7 @@ $ find . -name .terraform -exec echo {}/plugins \; | xargs du -hs --total
 19G
 ```
 
-However, you can configure Terraform CLI to use a centalized cache directory as
+However, you can configure Terraform CLI to use a centralized cache directory as
 long as your OS supports hardlinks. To do so, create `~/.terraformrc` with
 contents `plugin_cache_dir = "$HOME/Library/Caches/terraform/plugin-cache"` or
 some other directory that makes more sense to you. [Read more][doc] about 

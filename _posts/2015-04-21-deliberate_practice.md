@@ -2,7 +2,7 @@
 layout: post
 title: "Deliberate practice: keeping the pace"
 author: sortega
-summary: Digession on why is so difficult to keep practicing on your free time.
+summary: Digression on why it is so difficult to keep practicing on your free time.
 category: peopleware
 tags: [motivation, kata]
 ---

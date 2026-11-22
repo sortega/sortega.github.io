@@ -7,7 +7,7 @@ tags: [design]
 ---
 
 The software world is rife with colorful metaphors, so rich in fact
-that the following except from Code Complete[^cc] wont surprise any
+that the following excerpt from Code Complete[^cc] won't surprise any
 developer:
 
 > Computer science has some of the most colorful language of any
@@ -29,7 +29,7 @@ discipline. Within this cosmology there are two discrete
 phases. First, an initial design phase in which a software architect
 or team of architects forge the big ideas and take harsh decisions
 that will be costly to revert. Then, the construction phase consists
-on translating the design artifacts into code by the addition of
+of translating the design artifacts into code by the addition of
 menial details by the less skilled construction workers, junior
 developers in the enterprise parlance.
 
@@ -44,7 +44,7 @@ developers in the enterprise parlance.
 This metaphor is indeed at the core of how software engineering is
 conceived. However, something feels wrong when you look at the
 unrealized promises of this vision of our field. In this
-[talk][perrotta] on the history of software engineering, Paolo Perrota
+[talk][perrotta] on the history of software engineering, Paolo Perrotta
 elaborates on the reasons of this failure. How we have misunderstood
 and overstretched the architecture metaphor is one of them.
 
@@ -69,25 +69,25 @@ rigorous and structured as architects and engineers because they draft
 models, compute the resistance of their structures, build prototypes
 at scale and many similar things before passing to the construction
 phase. Stop feeling ashamed. If building a bridge and trying it with
-as many tons of weight as required was virtually free, they will do it
+as many tons of weight as required was virtually free, they would do it
 again and again as you run tests on your continuous integration
 machine. Imagine the impact of being able to build and tear down
 skyscrapers just to tweak the skyline of a city. In fact, testing the
 real thing is better than using approximate models so you can look
-down to the next engineer you find at a social party.
+down on the next engineer you find at a social party.
 
 <div style="margin: 1em 0; text-align: center">
     <img src="/assets/architecture/bridge.jpg" alt="A Lego bridge"
          style="width: 70%"/>
 		 <p style="text-align: center">
-		 Cute, but I can have the real think for free.
+		 Cute, but I can have the real thing for free.
 		 By <a href="https://www.flickr.com/photos/liwnik/">Liwnik</a>
 		 <a href="https://creativecommons.org/licenses/by-nd/2.0/">CC BY-ND 2.0</a>
     </p>
 </div>
 
 
-Other surprising consequence of architecture 2.0 is that all
+Another surprising consequence of architecture 2.0 is that all
 developers, junior or senior, "architects" or foot soldiers, we all
 are designing side by side. I'm sorry for the arrogant "architect", his
 social pyramid has just collapsed and he has no laborers below him

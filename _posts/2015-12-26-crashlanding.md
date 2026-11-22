@@ -20,7 +20,7 @@ fulfilling to see how we are getting closer to the devops ideals.
 [ansible]: https://www.ansible.com/
 
 This crash-course on Ansible was intense but having used Puppet in the past
-not so traumatic. A bigger challenge lies on the fact that 80% of JT's
+not so traumatic. A bigger challenge lies in the fact that 80% of JT's
 codebase is written in Ruby and RoR culture permeates everything.  This
 includes a non-trivial amount of the code owned by my team so I decided to
 speed-learn Ruby to improve the communication and cohesion with my pals.
@@ -51,7 +51,7 @@ presented, got immediate feedback and created [flashcards][anki] on the go to
 commit those knowledge pills to my memory during the following days[^anki].
 
 [^and]: And, to be fair, the frameworks, libraries and coding standards in use in your company.
-[^anki]: Space-repetition systems like [Anki][anki] feel like cheating. Don't tell anyone.
+[^anki]: Spaced-repetition systems like [Anki][anki] feel like cheating. Don't tell anyone.
 
 [deliberate]: /tags/#deliberate-practice-ref
 [neo]: https://www.rubykoans.com/
@@ -66,7 +66,7 @@ commit those knowledge pills to my memory during the following days[^anki].
 </div>
 
 Apart from being able to better empathize with my colleagues I took a small
-issue related with a Ruby service. Slightly changing how ElasticSearch was
+issue related to a Ruby service. Slightly changing how ElasticSearch was
 invoked from the service didn't look daunting. What could go wrong?
 
 As the relevant piece of code had no test, I tried to add an RSpec. To my
@@ -75,14 +75,14 @@ to the most important details (this was a [more-like-this][morelikethis] query
 and the text to be similar to was missing). I was puzzled because the code had
 been in production for a long time without reported issues and the more I
 looked at how [Rails Jbuilder][jbuilder] was used to generate the JSON query
-the most convinced I got of its correctness.
+the more convinced I got of its correctness.
 
 [morelikethis]: https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-mlt-query.html
 [jbuilder]: https://github.com/rails/jbuilder
 
 At this point some coworkers tried to help me. After some cold sweating, a
 coworker (thanks [Jose][jfcalvo]) confirmed that the query was correctly
-generated in production boxes. Other colleagues taught me useful thinks like
+generated in production boxes. Other colleagues taught me useful things like
 [Pry][pry]-powered debugging (thanks [Francesc][francesc]) but the mystery
 remained inscrutable for hours.
 
@@ -90,11 +90,11 @@ remained inscrutable for hours.
 [pry]: https://pryrepl.org/
 [francesc]: https://twitter.com/francesc_pla
 
-Did I finally give up on the test and implemented the change right
+Did I finally give up on the test and implement the change right
 away? Nope.  At some point I realized that the magically disappearing
 part of the query had `"should"` as key. If you are familiar with
 Jbuilder, you will know that it is a DSL based on dynamic methods in
-which whatever you call gets transformed in the attributes of a JSON.
+which whatever you call gets transformed into the attributes of a JSON.
 
     Jbuilder.new do |company|
       company.name name

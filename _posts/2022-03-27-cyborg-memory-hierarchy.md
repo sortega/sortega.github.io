@@ -7,7 +7,7 @@ category: other
 tags: [concept, memory]
 ---
 
-Computers have the need to store huge amounts of information and, at the same time, being able to access that memory 
+Computers have the need to store huge amounts of information and, at the same time, be able to access that memory 
 at blazingly fast rates. This poses the problem of how to get a fast and large memory when hardware memories are either fast, like registers or L1 cache lines; or big, like hard drives or solid state drives.
 
 <table style="width: 75%; margin: 1em auto; font-size: 80%">
@@ -49,7 +49,7 @@ at blazingly fast rates. This poses the problem of how to get a fast and large m
 
 This is solved in computer architecture by the interplay of two ideas: a **memory hierarchy** and **virtual memory**.
 The [memory hierarchy][mem_hier] consists of a pyramid with the fastest and smallest memories on the tip and slower 
-but bigger ones at the base. This arrangement allows you to have a complete copy of the information at the base, which is the biggest. Then, you can keep copies of the actively used information closer to the pyramid apex for better performance. [Virtual memory][virtual] is the illusion of having a single memory space which is the result of the collaboration of specific hardware (MMU, CPU features) with the operative system to transparently move data across the levels of the pyramid. The result is that, for most purposes and most of the time, programs running in your computer get to use a single memory space that feels as big as the base of the pyramid and almost as fast as its top.
+but bigger ones at the base. This arrangement allows you to have a complete copy of the information at the base, which is the biggest. Then, you can keep copies of the actively used information closer to the pyramid apex for better performance. [Virtual memory][virtual] is the illusion of having a single memory space which is the result of the collaboration of specific hardware (MMU, CPU features) with the operating system to transparently move data across the levels of the pyramid. The result is that, for most purposes and most of the time, programs running in your computer get to use a single memory space that feels as big as the base of the pyramid and almost as fast as its top.
 
 <div style="margin: 1em 0; text-align: center">
     <img src="/assets/cyborg/memory_hierarchy.png" 
@@ -96,7 +96,7 @@ estimated that the typical mind was able to hold 5 &plusmn; 2 chunks[^magic_numb
 are limited to about 4 chunks.
 
 I doubt we will cybernetically extend our working memory until brain-computer interfaces become a reality, but I 
-have some good news in the methodology front. The reason Miller got initially confused with the amount of mental 
+have some good news on the methodology front. The reason Miller got initially confused with the amount of mental 
 slots is that we can do more with less by having more elaborate and high level chunks. For example, I might be able 
 to work in my mind with only three digits (e.g. 7, 1, 4) but if they are dates, then I can hold many more digits 
 (e.g. 1492, 2001, 1991).
@@ -112,7 +112,7 @@ These are memories that we can use fluently, regardless of our smartphone batter
 Some of these memories are _declarative_ and can be expressed as answers to explicit questions. "What's the capital of Georgia? [Tbilisi][tbilisi] or Atlanta". We can extend our declarative memories by reading and studying for which there is a wealth of technologies and channels but the main enemy to beat is how fast those new memories fade away from us.
 
 We know thanks to Hermann Ebbinghaus and his tedious self-experimentation with memorizing long sequences of nonsense 
-words that facts decay exponentially in our minds unless reviewed and inter-related to other memories. His work was published in the XIX century, but no specific software was created to optimize when to review which piece of knowledge until Piotr Wozniak wrote the [first spaced repetition software (SRS)][supermemo] in 1987. The underlying idea of this kind of software is that you encode what you have already understood and learned and want to keep in you memory as flash cards (short questions and answers) and the system keeps track of when to do reviews. Due to Ebbinghaus forgetting curve, the interval between reviews grows exponentially, so you see the typical card again after months or years. This means that you can keep many tens of thousands of cards in your level-zero memory at the cost of a few minutes of daily review.
+words that facts decay exponentially in our minds unless reviewed and inter-related to other memories. His work was published in the XIX century, but no specific software was created to optimize when to review which piece of knowledge until Piotr Wozniak wrote the [first spaced repetition software (SRS)][supermemo] in 1987. The underlying idea of this kind of software is that you encode what you have already understood and learned and want to keep in your memory as flash cards (short questions and answers) and the system keeps track of when to do reviews. Due to Ebbinghaus forgetting curve, the interval between reviews grows exponentially, so you see the typical card again after months or years. This means that you can keep many tens of thousands of cards in your level-zero memory at the cost of a few minutes of daily review.
 
 For a nice explanation of how to implement this with [Anki][anki], one of the most popular SRS nowadays, I recommend reading [Augmenting Long-term Memory][ltm] by Michael Nielsen. He is also experimenting with articles that embed an SRS like [this one][quantum_country] about quantum computing.
 
@@ -126,7 +126,7 @@ What about non-declarative memory? Muscle memory cannot be reduced to declarativ
 
 When we process information we tend to take notes or perform annotations in the medium itself, so we can come back to them without needing long-term memorization. Note that technically, pen and notebook are already cybernetic extensions for this purpose.
 
-These notes are indeed very useful for us to solidify our understanding and organization of ideas, specially if we do a write-up like a blog post. The mere act of writing, even at book marginalia, also improves our initial memorization.
+These notes are indeed very useful for us to solidify our understanding and organization of ideas, especially if we do a write-up like a blog post. The mere act of writing, even at book marginalia, also improves our initial memorization.
 
 However, the value of these notes is limited unless they are connected and easily searchable. To get that extra value we need to up both our methodological and technological games.
 
@@ -137,7 +137,7 @@ I personally use [TiddlyWiki][tiddlywiki][^tw] with the amazing Soren's [TiddlyR
 
 On the methodology front, I recommend the philosophy of [Zettelkasten][zettelkasten] that was introduced by Niklas 
 Luhmann, a very prolific German social scientist that implemented the logical equivalent to a wiki for his research 
-notes using Victorian technology.  Luhmann was carefully digesting other academics books and articles into chunks or 
+notes using Victorian technology.  Luhmann was carefully digesting other academics' books and articles into chunks or 
 ideas written in index cards that were linked, tagged and annotated to form a web of knowledge that he traversed in a 
 myriad ways, leading to serendipitous connections bringing a deeper understanding—and many publications! By the way, 
 _zettel_ is German for note while _kasten_ means box.
@@ -147,7 +147,7 @@ _zettel_ is German for note while _kasten_ means box.
          alt="Drawing of furniture to hold index cards in small drawers"
          style="width: 80%"/>
     <p style="text-align: center; font-size: 90%">
-    How a personal wiki looks like in steampunk style
+    What a personal wiki looks like in steampunk style
     </p>
 </div>
 
@@ -157,7 +157,7 @@ Soren Bjornstad adapted TiddlyWiki for Zettelkasten and he extensively explains 
 
 At this level, we have all the source material—books[^plato], articles—we collected and totally or partially read and quite likely you took notes and made flashcards about. At the mid-level of technology, you can picture cozy bookshelves at home but to give you more value, you need to get it organized and searchable.
 
-For this purpose I use [Calibre][calibre], which was presented to me as _the iTunes of ebooks_. Any other ebook organizer will do as long as you have a nice desktop search engine, so you can easily get back to the tidbits of your books that are neither in you head nor your notes. The spotlight search of Mac OS X is a good starting point for this.
+For this purpose I use [Calibre][calibre], which was presented to me as _the iTunes of ebooks_. Any other ebook organizer will do as long as you have a nice desktop search engine, so you can easily get back to the tidbits of your books that are neither in your head nor your notes. The spotlight search of Mac OS X is a good starting point for this.
 
 Apart from these selected sources, we have ad-hoc information needs which we satisfy by using general search engines.
 Google, Bing, DuckDuckGo... choose your poison but once chosen, learn to use it properly
@@ -171,7 +171,7 @@ If you have SRS without a personal wiki you will tend to either create flashcard
 
 If you have a wiki without SRS you won't be fluid enough to take advantage of many things. For example, you can have great coding design patterns documented in your notes and never remember to apply them when the right conditions apply.
 
-If you only have a search engine, you might not even know what to search about to solve a problem and your thinking will tend to be more shallow (related book: [The Shallows: What the Internet is Doing to Out Brains][shallows]).
+If you only have a search engine, you might not even know what to search about to solve a problem and your thinking will tend to be more shallow (related book: [The Shallows: What the Internet is Doing to Our Brains][shallows]).
 
 ### How Neuralink or some other technology will change this?
 
@@ -188,10 +188,10 @@ implement one for yourself I am very interested in knowing about your experience
 [^magic]: "Any sufficiently advanced technology is indistinguishable from magic" (Arthur C. Clarke)
 [^best]: One exception is that we can keep walking and running sustainably way longer than other animals. When we were hunter-gatherers [persistence hunting][persistence_hunting]—hunting by exhausting your prey—was a thing. Another exception is our eye-to-hand coordination for throwing rocks and spears. I suppose people less apt at these things were wiped out from the gene pool by Mother Evolution.
 [^uni]: What a great pity not having had SRS in my tool belt during my university years. I would now remember more of the original content, and I would not have needed re-learning it years after my graduation.
-[^gwern]: Gwern estimates in [about 2 minutes][gwern] the total time that it takes remember a fact _foreverish_ with Anki. I am doubling that estimate to compensate form the rest of us not being as bright as him.
-[^tw]: One of the strong points of TiddlyWiki is how you can deeply customize it for your purposes without leaving its markup language and dropping to JavaScript. Its plugin mechanism is also based in the same customizations that a regular user can afford and that means the small community around it has published a huge amount of plugins that you can mix and match.
-[^plato]: A bookshelf was considered disruptive technology in times of Plato and Plato considered [books will make people forgetful][plato]. We can forgive him because there was no SRS back them to compensate for this effect.
-[^magic_number]: This is the origin of the _magic number 7_ (5 + 2) that is used to prescribe no more than 7 levels or class inheritance, no more than 7 attributes per class, no more than...
+[^gwern]: Gwern estimates in [about 2 minutes][gwern] the total time that it takes to remember a fact _foreverish_ with Anki. I am doubling that estimate to compensate for the rest of us not being as bright as him.
+[^tw]: One of the strong points of TiddlyWiki is how you can deeply customize it for your purposes without leaving its markup language and dropping to JavaScript. Its plugin mechanism is also based on the same customizations that a regular user can afford and that means the small community around it has published a huge amount of plugins that you can mix and match.
+[^plato]: A bookshelf was considered disruptive technology in times of Plato and Plato considered [books will make people forgetful][plato]. We can forgive him because there was no SRS back then to compensate for this effect.
+[^magic_number]: This is the origin of the _magic number 7_ (5 + 2) that is used to prescribe no more than 7 levels of class inheritance, no more than 7 attributes per class, no more than...
 
 [20rules]: https://www.supermemo.com/en/archives1990-2015/articles/20rules
 [alternatives]: https://alternativeto.net/software/notion/?feature=wiki&platform=software-as-a-service

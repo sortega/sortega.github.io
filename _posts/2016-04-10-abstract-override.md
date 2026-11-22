@@ -7,7 +7,7 @@ tags: [design, scala, patterns]
 ---
 
 Scala is a never ending source of new syntax, tools and ideas. Some of them are
-the bread and butter of the daily work (like cases classes, sealed traits and
+the bread and butter of the daily work (like case classes, sealed traits and
 higher order functions) but other language features are useful less often. This
 is the case for the abstract overriding of functions.
 
@@ -25,7 +25,7 @@ pattern so I'm going just to sketch the key points to make my point.
         alt="A three-layer cake"
         style="width: 80%"/>
     <br/>
-    <a href="https://www.flickr.com/photos/jshj/4619958228/">@jshj</a>'s rendition to layered architectures.
+    <a href="https://www.flickr.com/photos/jshj/4619958228/">@jshj</a>'s rendition of layered architectures.
 </div>
 
 If we want to have type-safe dependency injection we need to represent the
@@ -51,7 +51,7 @@ trait PropertiesConfigComponent {
 
 Next thing to represent with types: component dependencies. To such effect we
 can use just inheritance or type self-annotations. The following network
-component require to be mixed in a class having an implementation of
+component requires to be mixed in a class having an implementation of
 `ConfigComponent` and that closes the deal.
 
 {% highlight scala %}
@@ -60,7 +60,7 @@ trait NetworkComponent { this: ConfigComponent =>
 }
 {% endhighlight %}
 
-And finally we can bake our cake by mix all the components into a main class
+And finally we can bake our cake by mixing all the components into a main class
 or main object. It won't compile unless all component dependencies are
 successfully resolved ('referenced bean not found' no more).
 
